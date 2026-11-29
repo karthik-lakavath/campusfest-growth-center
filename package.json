@@ -1,1 +1,0 @@
-﻿{ "name": "campusfest-growth-center", "private": true, "version": "1.0.0", "description": "Attendee growth command center with an AI growth analyst", "engines": { "node": ">=18" }, "scripts": { "build:standalone": "node build.js", "test": "node tests/engine.test.js" } }
