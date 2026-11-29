@@ -1,0 +1,9 @@
+Stress-test dataset (seed 2026). Changes vs the original:
+- Paid Social spend doubled after 15 Mar (28 rows)
+- Community Groups paused after 20 Mar (22 daily rows removed)
+- 2 vendor credits (−₹4,500) and 5 import-retry duplicate rows added
+- Removed 134 Paid Social admitted check-in rows (25%)
+- 20 admitted check-ins changed to pending/unverified
+- 40 new denied attempts + 15 duplicate rows added
+- 60 confirmed registrations cancelled on 9 Apr (new status versions)
+- New target version on 1 Apr: visitors 2,400, budget ₹3,20,000

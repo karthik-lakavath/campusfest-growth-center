@@ -1,0 +1,255 @@
+{
+ "out": {
+  "base": {
+   "summary": {
+    "campaign_attendees": 2258.4474017435136,
+    "waitlist": 60,
+    "shuttle": 0,
+    "walkins": 125,
+    "uncapped": 2443.4474017435136,
+    "total": 2443.4474017435136,
+    "cap": 2955,
+    "marketing_spend": 300000,
+    "registered": 2887.8742665578557,
+    "identified": 3585.798258964908,
+    "reach": 964519.2444467684,
+    "cost_per_attendee": 122.77735128897639
+   },
+   "channels": [
+    {
+     "campaign": "Campus Ambassadors",
+     "spend_2025": 42000,
+     "spend_2026": 45000,
+     "reach_2026": 142716.23,
+     "identified_2026": 625.36,
+     "registered_2026": 541.98,
+     "show_2026": 0.75,
+     "attended_2025": 390,
+     "attended_2026": 406.48,
+     "deposit": false
+    },
+    {
+     "campaign": "Paid Social",
+     "spend_2025": 93000,
+     "spend_2026": 35000,
+     "reach_2026": 181200.54,
+     "identified_2026": 534.1,
+     "registered_2026": 283.74,
+     "show_2026": 0.72,
+     "attended_2025": 340,
+     "attended_2026": 204.29,
+     "deposit": true
+    },
+    {
+     "campaign": "Creator Partners",
+     "spend_2025": 59000,
+     "spend_2026": 20000,
+     "reach_2026": 109555.66,
+     "identified_2026": 256.04,
+     "registered_2026": 182.88,
+     "show_2026": 0.5,
+     "attended_2025": 175,
+     "attended_2026": 91.44,
+     "deposit": false
+    },
+    {
+     "campaign": "College Partnerships",
+     "spend_2025": 31000,
+     "spend_2026": 75000,
+     "reach_2026": 255213.79,
+     "identified_2026": 849.55,
+     "registered_2026": 764.6,
+     "show_2026": 0.86,
+     "attended_2025": 385,
+     "attended_2026": 654.15,
+     "deposit": false
+    },
+    {
+     "campaign": "Student Referrals",
+     "spend_2025": 19000,
+     "spend_2026": 50000,
+     "reach_2026": 129448.28,
+     "identified_2026": 732.68,
+     "registered_2026": 625.46,
+     "show_2026": 0.82,
+     "attended_2025": 275,
+     "attended_2026": 510.19,
+     "deposit": false
+    },
+    {
+     "campaign": "Organic Search",
+     "spend_2025": 14000,
+     "spend_2026": 15000,
+     "reach_2026": 71292.97,
+     "identified_2026": 302.26,
+     "registered_2026": 260.57,
+     "show_2026": 0.78,
+     "attended_2025": 195,
+     "attended_2026": 203.24,
+     "deposit": false
+    },
+    {
+     "campaign": "Community Groups",
+     "spend_2025": 16000,
+     "spend_2026": 20000,
+     "reach_2026": 75091.78,
+     "identified_2026": 285.82,
+     "registered_2026": 228.65,
+     "show_2026": 0.82,
+     "attended_2025": 165,
+     "attended_2026": 188.64,
+     "deposit": false
+    }
+   ]
+  },
+  "stretch": {
+   "summary": {
+    "campaign_attendees": 2955.0888257220467,
+    "waitlist": 90,
+    "shuttle": 150,
+    "walkins": 150,
+    "uncapped": 3345.0888257220467,
+    "total": 2955,
+    "cap": 2955,
+    "marketing_spend": 300000,
+    "registered": 3434.3734628882894,
+    "identified": 4154.562594484427,
+    "reach": 1078909.0060919425,
+    "cost_per_attendee": 101.5228426395939
+   },
+   "channels": [
+    {
+     "campaign": "Campus Ambassadors",
+     "spend_2025": 42000,
+     "spend_2026": 45000,
+     "reach_2026": 144699.16,
+     "identified_2026": 634.05,
+     "registered_2026": 549.51,
+     "show_2026": 0.79,
+     "attended_2025": 390,
+     "attended_2026": 432.74,
+     "deposit": false
+    },
+    {
+     "campaign": "Paid Social",
+     "spend_2025": 93000,
+     "spend_2026": 35000,
+     "reach_2026": 149030.96,
+     "identified_2026": 439.28,
+     "registered_2026": 264.48,
+     "show_2026": 0.82,
+     "attended_2025": 340,
+     "attended_2026": 216.61,
+     "deposit": true
+    },
+    {
+     "campaign": "Creator Partners",
+     "spend_2025": 59000,
+     "spend_2026": 20000,
+     "reach_2026": 88241.0,
+     "identified_2026": 206.22,
+     "registered_2026": 125.21,
+     "show_2026": 0.82,
+     "attended_2025": 175,
+     "attended_2026": 102.54,
+     "deposit": true
+    },
+    {
+     "campaign": "College Partnerships",
+     "spend_2025": 31000,
+     "spend_2026": 90000,
+     "reach_2026": 352361.98,
+     "identified_2026": 1172.94,
+     "registered_2026": 1055.64,
+     "show_2026": 0.9,
+     "attended_2025": 385,
+     "attended_2026": 948.32,
+     "deposit": false
+    },
+    {
+     "campaign": "Student Referrals",
+     "spend_2025": 19000,
+     "spend_2026": 65000,
+     "reach_2026": 193773.44,
+     "identified_2026": 1096.76,
+     "registered_2026": 936.26,
+     "show_2026": 0.89,
+     "attended_2025": 275,
+     "attended_2026": 831.4,
+     "deposit": false
+    },
+    {
+     "campaign": "Organic Search",
+     "spend_2025": 14000,
+     "spend_2026": 15000,
+     "reach_2026": 72283.53,
+     "identified_2026": 306.46,
+     "registered_2026": 264.19,
+     "show_2026": 0.82,
+     "attended_2025": 195,
+     "attended_2026": 216.37,
+     "deposit": false
+    },
+    {
+     "campaign": "Community Groups",
+     "spend_2025": 16000,
+     "spend_2026": 20000,
+     "reach_2026": 78518.93,
+     "identified_2026": 298.86,
+     "registered_2026": 239.09,
+     "show_2026": 0.87,
+     "attended_2025": 165,
+     "attended_2026": 207.11,
+     "deposit": false
+    }
+   ]
+  }
+ },
+ "increments": {
+  "Squad tickets (College Partnerships 31k->75k)": 269.15470777853943,
+  "Check-in referral rewards (19k->50k, +3pp show)": 235.1947139193557,
+  "Rs99 deposit on Paid Social (at 35k spend, vs no deposit at 35k)": 15.132823317184432,
+  "Overbooking + waitlist release": 60,
+  "Sponsor shuttles (stretch only)": 150,
+  "Cut Paid Social 93k->35k + Creators 59k->20k (loss)": -234.39789322963765,
+  "Ambassadors/Organic/Community re-sizing": 48.36304995807194
+ },
+ "alloc": {
+  "C04": 75000,
+  "C05": 50000,
+  "C01": 45000,
+  "C02": 35000,
+  "C03": 20000,
+  "C06": 15000,
+  "C07": 20000
+ },
+ "ops": {
+  "reminders_overbooking": 10000,
+  "reserve": 30000
+ },
+ "assumptions": {
+  "base": {
+   "elasticity": 0.6,
+   "deposit_reg_drop": 0.25,
+   "deposit_show": 0.72,
+   "referral_show_lift": 0.03,
+   "waitlist_recovery": 60,
+   "reminder_lift": 0.0,
+   "shuttle": 0,
+   "walkins": 125,
+   "reserve_to": "none"
+  },
+  "stretch": {
+   "elasticity": 0.8,
+   "deposit_reg_drop": 0.15,
+   "deposit_show": 0.78,
+   "referral_show_lift": 0.06,
+   "waitlist_recovery": 90,
+   "reminder_lift": 0.05,
+   "shuttle": 150,
+   "walkins": 150,
+   "reserve_to": "winners"
+  }
+ },
+ "cap": 2955
+}
